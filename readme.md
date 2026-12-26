@@ -43,7 +43,8 @@ your phone does, allow such apps. This is needed only once, but takes a day:
 3. After 24 hours, choose to keep it on indefinitely. After only seven days, updates would be blocked again.
 4. Install the app as described above, and tap "Install anyway".
 
-The phone then allows apps from every unverified developer, so be careful with what else you install.
+You can then turn the developer options off again, which some banking apps ask for, and updates still work. The phone
+now allows apps from every unverified developer, so be careful with what else you install.
 
 ### Updating
 
