@@ -31,6 +31,20 @@ it allows no apps from outside Google Play. It can be paused for a while.
 4. Add charchar to "Settings → Battery → Background usage limits → Never auto sleeping apps", so that casts and buzzes
    also arrive while the app is closed. On some versions, "Battery" is inside "Device care".
 
+### If the phone blocks unverified developers
+
+During 2027, Android starts to block apps whose developer is not registered with Google, and charchar's is not. Once
+your phone does, allow such apps. This is needed only once, but takes a day:
+
+1. Open "Settings → About phone", on a Galaxy also "Software information", and tap "Build number" seven times. That
+   turns on the developer options.
+2. Open "Settings → System → Developer options", on a Galaxy "Settings → Developer options". Turn on "Allow apps from
+   unverified developers" and follow the instructions.
+3. After 24 hours, choose to keep it on indefinitely. After only seven days, updates would be blocked again.
+4. Install the app as described above, and tap "Install anyway".
+
+The phone then allows apps from every unverified developer, so be careful with what else you install.
+
 ### Updating
 
 The app says when a new version is available, and installs it with a tap. The first time, Android asks whether charchar
