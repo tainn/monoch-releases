@@ -29,7 +29,7 @@ it allows no apps from outside Google Play. It can be paused for a while.
 2. Install the app as on a Pixel.
 3. Turn Auto Blocker on again, if you like. If it later blocks an update, turn it off for that moment.
 4. Add monoch to "Settings → Battery → Background usage limits → Never auto sleeping apps", so that casts, buzzes
-   and sound casts also arrive while the app is closed. On some versions, "Battery" is inside "Device care".
+   and voice also arrive while the app is closed. On some versions, "Battery" is inside "Device care".
 
 ### If the phone blocks unverified developers
 
